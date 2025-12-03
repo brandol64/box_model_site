@@ -1,0 +1,49 @@
+body {
+    font-family: cursive;
+    font-size: xx-large;
+    padding: 50px;
+    line-height: 4.5;
+    background-color: rgb(126, 152, 222);
+}
+
+.content-box {
+    background: rgb(255, 191, 0);
+    font-style: calc(24px + 1vw);
+    border-style: double;
+}
+
+.padding-box {
+    background: rgb(98, 120, 139);
+    padding: 100px;
+    border-style: groove;
+}
+
+.border-box {
+    background: lightblue;
+    border: 20px solid rgb(254, 254, 254);
+    border-style: double;
+}
+
+.margin-box {
+    background: lavender;
+    border: 30px solid rgb(255, 146, 255);
+    margin: 30px;
+    border-style: groove;
+}
+
+.full-box {
+    background: rgb(128, 62, 4);
+    padding: 50px;
+    border: 50px dotted rgb(251, 255, 0);
+    margin: 40px;
+}
+
+.content-box,
+.padding-box,
+.border-box,
+.margin-box,
+.full-box {
+    width: 650px;
+    min-height: 90px;
+    margin-bottom: 50px;
+}
